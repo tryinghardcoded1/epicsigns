@@ -1,0 +1,1194 @@
+# EPIC SIGNS & GRAPHICS
+# COMPLETE ONLINE DESIGN STUDIO, PRODUCT CONFIGURATOR & PROGRESSIVE WEB APPLICATION
+
+## ROLE
+
+Act as a senior full-stack software engineer, application architect, professional UI/UX designer, graphic design software developer, and PWA specialist.
+
+Build a complete, polished, functional online signage and printing platform for EPIC SIGNS & GRAPHICS.
+
+This is a client demonstration prototype that will eventually become part of the company's main website.
+
+The objective is to create a platform where customers can browse products, configure specifications, design their own artwork, preview their finished products, and submit quotation requests.
+
+IMPORTANT:
+
+- Build a real interactive application, not a static website mockup.
+- Do not create nonfunctional buttons.
+- Do not simulate interactions using static screenshots.
+- Do not flatten the design editor into a single image.
+- Implement real product configuration and pricing logic.
+- Implement a genuinely editable graphic design canvas.
+- Make the entire application responsive and installable as a PWA.
+- Test the actual customer workflow.
+
+Use the uploaded reference images throughout development.
+
+==================================================
+1. OFFICIAL BRAND IDENTITY
+==================================================
+
+Company: EPIC SIGNS & GRAPHICS.
+
+Use the uploaded official company logo as the authoritative brand asset.
+
+Do not redraw, distort, recolor, or replace the supplied logo.
+
+### BRAND COLOR PALETTE
+
+Use the following colors:
+
+Primary blue: #087BAF
+Deep navy: #082E49
+Secondary blue: #06496D
+Light blue: #38B9E9
+Pale blue: #EAF6FC
+White: #FFFFFF
+Background: #F3F6F8
+Text: #102B43
+
+The interface must match the actual logo.
+
+DO NOT use purple, green, orange, or unrelated primary accent colors.
+
+### VISUAL DIRECTION
+
+Create a premium commercial signage and printing platform.
+
+Combine the visual experience of:
+
+- A professional e-commerce website.
+- An online printing product configurator.
+- A modern graphic design studio.
+- A customer quotation platform.
+
+Design characteristics:
+
+- Clean white surfaces.
+- Navy typography and navigation.
+- Blue primary actions.
+- Professional product imagery.
+- Subtle shadows.
+- Modern cards.
+- Carefully structured spacing.
+- Premium typography.
+- Clear visual hierarchy.
+- Consistent branding.
+
+The uploaded application screenshot is the primary visual reference.
+
+Reproduce its general layout and quality, but make all elements responsive and functional.
+
+==================================================
+2. APPLICATION STRUCTURE
+==================================================
+
+Create a complete customer-facing application with:
+
+### Main Navigation
+
+- Home.
+- All Products.
+- Storefront Signs.
+- Channel Letters.
+- Awnings.
+- Window Graphics.
+- Vehicle Wraps.
+- Large-Format Printing.
+- Interior Signage.
+- Custom Signs & Graphics.
+
+Include:
+
+- Official company logo.
+- Search.
+- Shopping cart.
+- Get a Quote.
+- Account entry point, with no mandatory account registration for the demo.
+
+### HOMEPAGE
+
+Hero heading:
+
+"Design Your Perfect Sign"
+
+Supporting text:
+
+"Customize, preview and order — it's that easy!"
+
+Primary action:
+
+"Start Designing"
+
+Secondary action:
+
+"Explore Products"
+
+Show:
+
+- Professional storefront signage imagery.
+- Featured products.
+- Service categories.
+- Popular designs.
+- How the design process works.
+- Portfolio samples.
+- Quote call-to-action.
+
+The homepage must have a polished commercial appearance.
+
+==================================================
+3. COMPLETE PRODUCT CATALOG
+==================================================
+
+Epic Signs offers eight primary service categories.
+
+Create these categories with appropriate products and product descriptions.
+
+### STOREFRONT SIGNS
+
+- Illuminated Storefront Signs.
+- Non-Illuminated Business Signs.
+- Dimensional Letter Signs.
+- Custom Storefront Signs.
+
+### CHANNEL LETTERS
+
+- Front-Lit Channel Letters.
+- Back-Lit Channel Letters.
+- Front and Back-Lit Channel Letters.
+
+### AWNINGS
+
+- Retractable Awnings.
+- Fixed Fabric Awnings.
+- Custom Printed Awnings.
+
+### WINDOW GRAPHICS
+
+- Window Vinyl Graphics.
+- Frosted Window Film.
+- Perforated Window Graphics.
+- Custom Window Decals.
+
+### VEHICLE WRAPS
+
+- Full Vehicle Wraps.
+- Partial Vehicle Wraps.
+- Vehicle Lettering.
+- Vehicle Decals.
+
+### LARGE-FORMAT PRINTING
+
+- Premium Single Sided Banner.
+- Double Sided Banner.
+- Mesh Banner.
+- Retractable Banner Stand.
+- Large Format Posters.
+- Custom Vinyl Graphics.
+
+### INTERIOR SIGNAGE
+
+- Acrylic Signs.
+- Dimensional Wall Letters.
+- Reception Signs.
+- Directional Signs.
+
+### CUSTOM SIGNS & GRAPHICS
+
+- Custom Business Signs.
+- Promotional Signs.
+- Custom Printed Graphics.
+
+Use individual product cards and product detail pages.
+
+Every product must have structured product data.
+
+Do not create one universal product configuration form with identical options for every category.
+
+==================================================
+4. PRODUCT CONFIGURATOR
+==================================================
+
+Build a reusable product configuration engine.
+
+Fully implement the PREMIUM SINGLE SIDED BANNER first.
+
+Its interface must closely follow the uploaded product configurator screenshot.
+
+### CONFIGURATION OPTIONS
+
+SIZE:
+- Standard sizes.
+- Custom size.
+
+DIMENSIONS:
+- Width in inches.
+- Height in inches.
+- Validate numeric values.
+- Prevent zero or negative dimensions.
+
+MATERIAL:
+- Standard Vinyl.
+- Premium Vinyl.
+- Heavy-Duty Vinyl.
+- Mesh Vinyl.
+
+HEM TYPE:
+- No Hem.
+- Hem All Sides.
+- Hem Top and Bottom.
+- Custom Finishing.
+
+GROMMETS:
+- No Grommets.
+- Four Corners.
+- Three Grommets Top and Bottom.
+- Custom Spacing.
+
+POLE POCKETS:
+- None.
+- Top.
+- Bottom.
+- Top and Bottom.
+
+QUANTITY:
+- Numeric field.
+- Increase and decrease controls.
+- Quantity validation.
+
+DELIVERY:
+- Customer Pickup.
+- Local Delivery.
+- Shipping.
+
+The selected options must remain intact when the customer enters the editor or returns to configuration.
+
+Provide a clear product summary.
+
+==================================================
+5. REAL DYNAMIC PRICING ENGINE
+==================================================
+
+Implement a real TypeScript pricing engine.
+
+The customer must see the price update immediately whenever a product option changes.
+
+Do not use fake price updates or static numbers.
+
+Keep pricing rules separate from UI components.
+
+### ILLUSTRATIVE PRICING RULES
+
+Base printing rates per square foot:
+
+Standard Vinyl: $6.
+Premium Vinyl: $8.
+Heavy-Duty Vinyl: $10.
+Mesh Vinyl: $9.
+
+Finishing surcharges per unit:
+
+Hem All Sides: $5.
+Grommets: $3.
+Pole Pockets: $4.
+
+Shipping demonstration charge: $15.
+
+These are fictional demonstration values and must never be represented as Epic Signs' actual prices.
+
+### FORMULA
+
+Area in square feet:
+
+(Width × Height) / 144.
+
+Base Price:
+
+Area × Selected Material Rate.
+
+Unit Price:
+
+Base Price + Applicable Finishing Surcharges.
+
+Subtotal:
+
+Unit Price × Quantity.
+
+Estimated Total:
+
+Subtotal + Applicable Delivery Charges.
+
+Round displayed prices to two decimal places.
+
+### REQUIRED PRICING TEST
+
+Input:
+
+Width: 48 inches.
+Height: 24 inches.
+Material: Premium Vinyl.
+Hem: All Sides.
+Grommets: Selected.
+Pole Pockets: None.
+Quantity: 2.
+Delivery: Customer Pickup.
+
+Expected:
+
+48 × 24 / 144 = 8 square feet.
+
+8 × $8 = $64.
+
+$64 + $5 + $3 = $72 per unit.
+
+$72 × 2 = $144 subtotal.
+
+Estimated total = $144.
+
+The application must produce this exact result through its actual calculation logic.
+
+Changing any option must trigger a recalculation.
+
+Display:
+
+"Demonstration pricing only. Final pricing subject to confirmation by Epic Signs & Graphics."
+
+==================================================
+6. EPIC SIGNS DESIGN STUDIO
+==================================================
+
+THIS IS THE MOST IMPORTANT PART OF THE APPLICATION.
+
+Build a complete interactive graphic design editor using:
+
+React + TypeScript + Fabric.js.
+
+The customer must be able to independently edit every text element, image, and shape.
+
+Use the uploaded sample banner artwork as the visual reference for an editable demonstration template.
+
+NEVER treat the sample banner as one flattened image.
+
+Recreate its layout using separate text objects, image objects, and shapes.
+
+### DESKTOP EDITOR LAYOUT
+
+Use three main areas:
+
+LEFT: Design Tools.
+
+CENTER: Design Canvas.
+
+RIGHT: Properties and Product Settings.
+
+### LEFT PANEL — DESIGN TOOLS
+
+Organize tools into collapsible groups.
+
+#### TEXT
+
+- Add Heading.
+- Add Subtitle.
+- Add Text.
+- Edit content.
+- Font family.
+- Font size.
+- Font color.
+- Bold.
+- Italic.
+- Underline.
+- Alignment.
+- Letter spacing where supported.
+
+#### IMAGES
+
+- Upload PNG.
+- Upload JPG/JPEG.
+- Upload WebP.
+- Insert uploaded images onto canvas.
+- Reposition images.
+- Resize images.
+- Rotate images.
+- Adjust opacity.
+- Delete images.
+
+Use real upload controls and validate file formats and sizes.
+
+#### SHAPES
+
+- Rectangle.
+- Circle.
+- Triangle.
+- Line.
+- Star.
+- Basic decorative shapes.
+
+Allow fill, border, thickness, and opacity customization.
+
+#### BACKGROUNDS
+
+- Solid colors.
+- Custom color picker.
+- Predefined brand colors.
+- Background presets.
+
+#### EDITABLE TEMPLATES
+
+Create at least six working templates:
+
+1. Grand Opening.
+2. Business Promotion.
+3. Special Sale.
+4. Restaurant Promotion.
+5. Construction Company Promotion.
+6. Your Brand.
+
+Each template must consist of independently editable canvas objects.
+
+Create an EPIC SIGNS demonstration banner based on the uploaded artwork.
+
+Use the official uploaded logo as its logo asset.
+
+### CENTER — DESIGN CANVAS
+
+Implement a genuinely functional Fabric.js canvas.
+
+Requirements:
+
+- Preserve product aspect ratio.
+- Support multiple objects.
+- Select objects.
+- Drag objects.
+- Resize objects.
+- Rotate objects.
+- Edit text.
+- Move images.
+- Change object layers.
+- Delete objects.
+- Duplicate objects.
+- Zoom in and out.
+- Fit to screen.
+- Undo.
+- Redo.
+- Reset.
+
+Add:
+
+- Printable area boundary.
+- Safe-area guide.
+- Product dimensions.
+- Canvas background.
+
+The visible canvas size must be independent of the actual design coordinate system.
+
+Changing product dimensions must update the canvas proportions without distorting existing artwork.
+
+### RIGHT — PROPERTIES PANEL
+
+Show controls relevant to the selected object.
+
+TEXT:
+- Content.
+- Font.
+- Size.
+- Color.
+- Alignment.
+- Bold.
+- Italic.
+
+IMAGE:
+- Width.
+- Height.
+- Rotation.
+- Opacity.
+
+SHAPE:
+- Fill.
+- Border.
+- Thickness.
+- Opacity.
+
+Include:
+- Duplicate.
+- Delete.
+- Bring Forward.
+- Send Backward.
+
+When no object is selected, show product specifications.
+
+==================================================
+7. DESIGN EDITOR TOOLBAR
+==================================================
+
+Add a toolbar above the canvas.
+
+Include:
+
+- Undo.
+- Redo.
+- Zoom In.
+- Zoom Out.
+- Fit to Screen.
+- Preview.
+- Save Design.
+- Reset Design.
+- Download Artwork.
+
+Every control must work.
+
+Implement actual PNG export from the Fabric.js artwork.
+
+Export only the artwork.
+
+Do not include:
+- Application navigation.
+- Toolbars.
+- Selection borders.
+- Resize handles.
+- Canvas guides.
+- Editor panels.
+
+Preserve the artwork aspect ratio.
+
+Use a higher-resolution export process suitable for a demonstration proof.
+
+Do not claim that a basic PNG export is automatically production-certified print artwork.
+
+Keep the export module ready for future PDF and print-production specifications.
+
+==================================================
+8. PRODUCT PREVIEW AND MOCKUP
+==================================================
+
+Implement two preview modes:
+
+1. Flat Artwork Preview.
+2. Product Mockup Preview.
+
+Fully implement the banner mockup.
+
+The customer's actual artwork must be displayed on the mockup.
+
+Create a visually realistic banner with:
+
+- Fabric appearance.
+- Edges.
+- Grommets.
+- Subtle folds.
+- Shadows.
+- Appropriate lighting.
+
+The live preview must update when the customer modifies the canvas.
+
+Use actual exported canvas artwork as the source for the mockup.
+
+Do not use an unrelated static product image as the preview.
+
+Create expandable mockup components for:
+
+- Storefront Signs.
+- Channel Letters.
+- Awnings.
+- Window Graphics.
+- Vehicle Wraps.
+- Interior Signage.
+
+For the initial demo, these other mockups may use clearly identified demonstration templates rather than pretending to have complete 3D editing capabilities.
+
+==================================================
+9. PRODUCT-SPECIFIC EDITOR ARCHITECTURE
+==================================================
+
+Build one reusable design engine.
+
+Adapt product options and artwork dimensions to each product.
+
+### STOREFRONT SIGNS
+
+Support:
+- Sign dimensions.
+- Text.
+- Logo.
+- Colors.
+- Materials.
+- Basic visual preview.
+
+### CHANNEL LETTERS
+
+Support:
+- Lettering.
+- Dimensions.
+- Font and style.
+- Illumination options.
+- Colors.
+- Mounting options.
+
+### AWNINGS
+
+Support:
+- Awning type.
+- Dimensions.
+- Fabric.
+- Colors.
+- Graphics.
+
+### WINDOW GRAPHICS
+
+Support:
+- Dimensions.
+- Vinyl options.
+- Text.
+- Logos.
+- Graphics.
+
+### VEHICLE WRAPS
+
+Support:
+- Vehicle selection.
+- Partial or full wrap.
+- Artwork upload.
+- Mockup-ready architecture.
+
+### LARGE-FORMAT PRINTING
+
+Support:
+- Banners.
+- Posters.
+- Custom vinyl graphics.
+- Product configuration.
+- Full 2D editor.
+
+### INTERIOR SIGNAGE
+
+Support:
+- Dimensions.
+- Materials.
+- Mounting.
+- Lettering.
+- Graphic design.
+
+### CUSTOM SIGNS & GRAPHICS
+
+Support:
+- Custom dimensions.
+- Artwork upload.
+- Reference pictures.
+- Special instructions.
+- Custom quotation requests.
+
+Fully implement the large-format banner workflow first.
+
+Other categories must be navigable and structured for future expansion.
+
+==================================================
+10. CART AND QUOTATION SYSTEM
+==================================================
+
+Create a functional demonstration cart.
+
+Allow customers to add multiple configured products.
+
+Display:
+
+- Product name.
+- Product image.
+- Dimensions.
+- Material.
+- Finishing.
+- Grommets.
+- Pole Pockets.
+- Quantity.
+- Delivery.
+- Artwork thumbnail.
+- Unit price.
+- Subtotal.
+- Estimated total.
+
+Allow customers to:
+
+- Change quantity.
+- Remove products.
+- Review specifications.
+- Return to edit a design.
+- Continue to quotation.
+
+### QUOTE REQUEST FORM
+
+Fields:
+
+- Full Name.
+- Email.
+- Phone Number.
+- Company Name.
+- Special Instructions.
+
+Include the complete configured product and artwork information in the quotation record.
+
+After submission, show a professional confirmation screen.
+
+For this prototype, store the quotation locally and simulate submission.
+
+Do not claim that an email or real order was sent.
+
+Do not integrate real payment processing.
+
+==================================================
+11. SAVED DESIGNS AND LOCAL PERSISTENCE
+==================================================
+
+Customers must be able to save their work and return to it.
+
+Use IndexedDB for:
+
+- Design documents.
+- Large image files.
+- Artwork assets.
+- Saved drafts.
+- Draft orders.
+
+Use localStorage only for lightweight preferences and application state.
+
+Use Fabric.js JSON serialization to preserve individual objects.
+
+Preserve:
+
+- Text.
+- Fonts.
+- Colors.
+- Shapes.
+- Images.
+- Layers.
+- Product dimensions.
+- Product configuration.
+- Quantity.
+
+Do not rely on temporary browser object URLs as permanent storage.
+
+Restore uploaded images and canvas objects correctly when a saved design is reopened.
+
+Keep the application structured for future Firebase integration.
+
+Do not require Firebase credentials for the initial prototype.
+
+==================================================
+12. COMPLETE PROGRESSIVE WEB APPLICATION
+==================================================
+
+Build the entire application as a Progressive Web App.
+
+This must be a genuinely installable web application, not just a responsive website.
+
+Implement:
+
+- Web App Manifest.
+- Service Worker.
+- Application icons.
+- Official branded icon design.
+- Standalone display mode.
+- Theme colors.
+- Background colors.
+- Offline application shell.
+- Static asset caching.
+- Update detection.
+- HTTPS-ready configuration.
+
+Use the official Epic Signs logo for PWA branding.
+
+Generate appropriate icon variants without distorting the original logo.
+
+### INSTALLATION
+
+Support installation on:
+
+- Android.
+- iPhone.
+- Desktop browsers that support PWA installation.
+
+Show an unobtrusive installation prompt.
+
+For iOS, include simple instructions for adding the application to the home screen.
+
+Never force visitors to install the PWA before using the website.
+
+### OFFLINE SUPPORT
+
+Allow:
+
+- Cached application access.
+- Previously saved product drafts.
+- Previously saved design documents.
+- Offline editing of locally available designs.
+
+When connectivity returns, allow customers to continue uploading artwork and submitting quotation requests.
+
+Do not report a quotation as submitted while offline.
+
+Do not cache sensitive customer information indiscriminately.
+
+==================================================
+13. DEDICATED MOBILE APPLICATION EXPERIENCE
+==================================================
+
+Create a separate mobile-responsive interface design within the same application.
+
+Do not simply compress the desktop three-column editor.
+
+### MOBILE HOMEPAGE
+
+Include:
+
+- Compact branded navigation.
+- Company logo.
+- Search.
+- Cart.
+- Service categories.
+- Product cards.
+- Product photographs.
+- Clear Start Designing actions.
+
+### MOBILE CONFIGURATOR
+
+Use a vertically organized layout.
+
+Include:
+
+- Product image.
+- Size.
+- Width.
+- Height.
+- Material.
+- Hem.
+- Grommets.
+- Pole pockets.
+- Quantity.
+- Delivery.
+- Live price.
+
+Keep the estimated total visible and easy to access.
+
+### MOBILE DESIGN EDITOR
+
+Create a touch-first design editor.
+
+Layout:
+
+- Full-width central canvas.
+- Compact top toolbar.
+- Bottom design tool navigation.
+- Contextual editing panel.
+- Full-screen preview.
+
+Bottom tools:
+
+- Text.
+- Images.
+- Shapes.
+- Templates.
+- Background.
+
+Support:
+
+- Touch selection.
+- Drag and drop.
+- Touch resizing.
+- Rotation.
+- Pinch to zoom.
+- Two-finger panning.
+- Undo.
+- Redo.
+- Save.
+- Preview.
+- Download.
+
+When an object is selected, display its settings in a mobile-friendly bottom sheet.
+
+Do not allow the tool panels to permanently cover the majority of the canvas.
+
+Maintain adequate touch target sizes and clear spacing.
+
+### MOBILE MOCKUP PREVIEW
+
+Allow full-screen preview of the completed design.
+
+The preview must display the customer's actual artwork.
+
+Allow customers to return to the editor without losing changes.
+
+### RESPONSIVENESS TESTING
+
+Test:
+
+- Desktop.
+- Tablet.
+- Android browser.
+- Android standalone PWA.
+- iPhone Safari.
+- iPhone standalone mode.
+
+Ensure no horizontal overflow.
+
+Ensure the editor remains practical on smaller screens.
+
+==================================================
+14. APPLICATION TECHNICAL ARCHITECTURE
+==================================================
+
+Use:
+
+- React.
+- TypeScript.
+- Vite-compatible application architecture.
+- Fabric.js.
+- Modular CSS.
+- IndexedDB.
+- LocalStorage for lightweight preferences.
+- Web App Manifest.
+- Service Worker.
+
+Keep the application compatible with Google AI Studio Build mode.
+
+Do not introduce a separate backend requirement for the first prototype.
+
+Use a maintainable component structure:
+
+- AppNavigation.
+- HomePage.
+- ProductCatalog.
+- ProductCard.
+- ProductDetails.
+- ProductConfigurator.
+- PricingEngine.
+- DesignStudio.
+- DesignCanvas.
+- DesignToolbar.
+- DesignTools.
+- DesignProperties.
+- TemplateGallery.
+- ProductMockup.
+- ArtworkExporter.
+- ShoppingCart.
+- OrderSummary.
+- QuoteRequest.
+- PWAInstallPrompt.
+
+Keep product data, pricing logic, canvas logic, storage logic, and UI components separate.
+
+Use proper TypeScript types and error handling.
+
+Avoid unnecessary libraries.
+
+Do not require API keys or secret credentials for basic operation.
+
+If a particular PWA feature requires production HTTPS or deployment configuration, implement the corresponding code and document the deployment requirement.
+
+==================================================
+15. SECURITY AND DATA VALIDATION
+==================================================
+
+Implement reasonable validation for:
+
+- Product dimensions.
+- Quantity.
+- Uploaded file formats.
+- Image file size.
+- Customer email.
+- Required quote fields.
+- Design data.
+
+Avoid executing uploaded files.
+
+Treat uploaded images as untrusted content.
+
+Do not expose customer quotation information publicly.
+
+For this local demonstration, clearly distinguish locally stored prototype data from production-secure cloud storage.
+
+==================================================
+16. FUNCTIONAL ACCEPTANCE TESTS
+==================================================
+
+Do not consider the application complete just because the design looks correct.
+
+Actually execute the following tests.
+
+### TEST A — PRODUCT CONFIGURATION
+
+1. Open the application.
+2. Navigate to Large-Format Printing.
+3. Select Premium Single Sided Banner.
+4. Change dimensions.
+5. Change material.
+6. Change hem.
+7. Change grommets.
+8. Change pole pockets.
+9. Change quantity.
+10. Change delivery.
+
+Verify that the order summary updates.
+
+### TEST B — PRICING CALCULATION
+
+Enter:
+
+Width: 48 inches.
+Height: 24 inches.
+Material: Premium Vinyl.
+Hem: All Sides.
+Grommets: Selected.
+Pole Pockets: None.
+Quantity: 2.
+Delivery: Customer Pickup.
+
+Expected output:
+
+Base Price: $64.
+Hem: $5.
+Grommets: $3.
+Unit Price: $72.
+Subtotal: $144.
+Shipping: $0.
+Estimated Total: $144.
+
+Verify the result using the actual TypeScript pricing function.
+
+### TEST C — EDITOR FUNCTIONALITY
+
+1. Add a heading.
+2. Edit the heading.
+3. Change its font.
+4. Change font size.
+5. Change its color.
+6. Move it.
+7. Resize it.
+8. Upload the official Epic Signs logo.
+9. Move and resize the logo.
+10. Add a shape.
+11. Change its color.
+12. Duplicate an object.
+13. Delete an object.
+14. Change layer order.
+15. Undo.
+16. Redo.
+
+Verify that each object remains independently editable.
+
+### TEST D — TEMPLATE FUNCTIONALITY
+
+1. Open the Epic Signs sample banner.
+2. Select its headline.
+3. Change the wording.
+4. Change the text color.
+5. Move the logo.
+6. Add an additional text object.
+7. Change the background.
+
+Verify that the template is composed of individual editable objects.
+
+### TEST E — ARTWORK EXPORT
+
+1. Save the artwork.
+2. Download a PNG.
+3. Open the downloaded PNG.
+4. Verify that it contains the actual artwork.
+5. Verify that the editor interface is not included.
+6. Verify that the aspect ratio is preserved.
+7. Verify that selection handles and guides are excluded.
+
+### TEST F — PRODUCT PREVIEW
+
+Change the artwork and verify that the banner mockup updates.
+
+### TEST G — CART AND QUOTE
+
+1. Add the banner to the cart.
+2. Review specifications.
+3. Change quantity.
+4. Verify subtotal.
+5. Open quotation.
+6. Enter customer information.
+7. Submit the simulated request.
+8. Verify the confirmation screen.
+9. Verify that the quotation record contains product and design information.
+
+### TEST H — SAVED DESIGN
+
+1. Save the design.
+2. Navigate away.
+3. Reopen the design.
+4. Restore all canvas objects.
+5. Verify product configuration.
+6. Verify uploaded images.
+
+### TEST I — MOBILE
+
+Test:
+
+- Mobile navigation.
+- Product configuration.
+- Dynamic pricing.
+- Image upload.
+- Touch editing.
+- Object movement.
+- Canvas zoom.
+- Full-screen preview.
+- Quote workflow.
+
+### TEST J — PWA
+
+Verify:
+
+- Manifest configuration.
+- Service Worker registration.
+- Installability when supported.
+- Offline application shell.
+- Saved draft access.
+- Recovery after reconnecting.
+
+Do not report a test as passed unless it was actually executed.
+
+==================================================
+17. FINAL DEVELOPMENT PRIORITIES
+==================================================
+
+Build the application itself now.
+
+Do not respond with another implementation plan.
+
+Prioritize the development in this order:
+
+1. Official branding and complete application shell.
+2. Product catalog and service navigation.
+3. Banner product configurator.
+4. Real dynamic pricing engine.
+5. Fully editable Fabric.js design editor.
+6. Editable templates using the Epic Signs sample artwork.
+7. Live banner mockup.
+8. Actual artwork PNG export.
+9. Cart and quotation workflow.
+10. Dedicated mobile interface.
+11. IndexedDB design persistence.
+12. PWA installation and offline support.
+13. Responsive testing and final refinement.
+
+Make the complete banner customization experience the strongest and most polished feature.
+
+The other service categories should already be structured into the architecture, ready for their specialized product configuration and visualization systems.
+
+Do not waste development time making unfinished features look functional.
+
+Fix errors before moving on.
+
+At the end, provide an honest test report showing:
+
+- Successfully implemented features.
+- Tests actually passed.
+- Tests failed.
+- Incomplete features.
+- Browser limitations.
+- Production integration requirements.
+
+The finished result must be impressive enough to demonstrate to the owner of Epic Signs & Graphics.
+
+The customer should be able to open the application on a computer or mobile phone, select a banner, configure its specifications, create an original design, preview the finished product, save their work, and submit a quotation.
+
+BUILD THE RUNNING APPLICATION NOW.
